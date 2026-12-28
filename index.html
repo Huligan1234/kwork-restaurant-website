@@ -1,0 +1,404 @@
+&lt;!DOCTYPE html&gt;
+&lt;html lang="uz"&gt;
+&lt;head&gt;
+&lt;meta charset="UTF-8"&gt;
+&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+&lt;meta name="description" content="SAFFRON - Premium milliy va zamonaviy oshxona. Mazali taomlar, iliq muhit va professional xizmat.">&gt;
+&lt;meta name="keywords" content="SAFFRON, restaurant, oshxona, o'zbek taomlari, Toshkent"&gt;
+&lt;meta name="author" content="SAFFRON"&gt;
+&lt;meta property="og:title" content="SAFFRON - Premium Restoran"&gt;
+&lt;meta property="og:description" content="Mazali taomlar va iliq muhit. Bizni ziyorat qiling!">&gt;
+&lt;meta property="og:type" content="website"&gt;
+&lt;title&gt;SAFFRON - Premium Restoran | Milliy va Zamonaviy Oshxona&lt;/title&gt;
+&lt;style&gt;
+:root{--green:#1a4a3a;--green-dark:#0f2d22;--green-light:#2d6b54;--cream:#faf6f0;--cream-dark:#f0e8d8;--gold:#c9a84c;--gold-light:#e8d48b;--white:#ffffff;--text-dark:#1a1a1a;--text-muted:#5a5a5a;--text-light:#8a8a7a}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Georgia','Segoe UI',system-ui,serif;background:var(--cream);color:var(--text-dark);line-height:1.7}
+nav{position:fixed;top:0;left:0;right:0;background:rgba(26,74,58,0.97);backdrop-filter:blur(12px);z-index:1000;padding:0 2rem}
+.nav-container{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{font-size:1.6rem;font-weight:700;color:var(--gold);text-decoration:none;letter-spacing:4px;text-transform:uppercase}
+.nav-links{display:flex;gap:1.5rem;list-style:none;align-items:center}
+.nav-links a{color:rgba(250,246,240,0.8);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color 0.3s;letter-spacing:1px;text-transform:uppercase}
+.nav-links a:hover,.nav-links a:focus{color:var(--gold)}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:5px}
+.hamburger span{width:25px;height:2px;background:var(--gold);transition:0.3s}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;position:relative;background:linear-gradient(135deg,var(--green-dark) 0%,var(--green) 50%,var(--green-light) 100%);padding:2rem;overflow:hidden}
+.hero::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:radial-gradient(circle at 30% 70%,rgba(201,168,76,0.08) 0%,transparent 50%)}
+.hero-content{position:relative;z-index:2;text-align:center;max-width:700px}
+.hero-subtitle{color:var(--gold);font-size:0.9rem;letter-spacing:4px;text-transform:uppercase;margin-bottom:1rem;font-weight:600}
+.hero h1{font-size:3.5rem;color:var(--cream);font-weight:700;line-height:1.2;margin-bottom:1.5rem}
+.hero p{font-size:1.15rem;color:rgba(250,246,240,0.8);margin-bottom:2.5rem;line-height:1.8}
+.hero-buttons{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.btn{padding:0.875rem 2rem;border-radius:4px;font-size:0.95rem;font-weight:600;text-decoration:none;transition:all 0.3s;cursor:pointer;border:none;letter-spacing:1px;text-transform:uppercase;font-family:inherit}
+.btn-gold{background:var(--gold);color:var(--green-dark)}
+.btn-gold:hover{background:var(--gold-light);transform:translateY(-2px);box-shadow:0 10px 30px rgba(201,168,76,0.3)}
+.btn-outline-light{background:transparent;color:var(--cream);border:1px solid rgba(250,246,240,0.4)}
+.btn-outline-light:hover{border-color:var(--gold);color:var(--gold)}
+section{padding:5rem 2rem}
+.container{max-width:1100px;margin:0 auto}
+.section-header{text-align:center;margin-bottom:3.5rem}
+.section-header .subtitle{color:var(--gold);font-size:0.85rem;letter-spacing:4px;text-transform:uppercase;margin-bottom:0.5rem;display:block;font-weight:600}
+.section-header h2{font-size:2.3rem;color:var(--green-dark);font-weight:700}
+.section-header p{color:var(--text-muted);margin-top:0.75rem;max-width:600px;margin-left:auto;margin-right:auto}
+.about{background:var(--white)}
+.about-content{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.about-img{width:100%;height:400px;background:linear-gradient(135deg,var(--green) 0%,var(--green-light) 100%);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:4rem;color:var(--gold)}
+.about-text h3{font-size:1.8rem;color:var(--green-dark);margin-bottom:1rem}
+.about-text p{color:var(--text-muted);margin-bottom:1rem}
+.about-features{list-style:none;margin-top:1.5rem;display:grid;grid-template-columns:1fr 1fr;gap:0.75rem}
+.about-features li{color:var(--text-dark);font-size:0.95rem;padding-left:1.5rem;position:relative}
+.about-features li::before{content:'\2726';color:var(--gold);position:absolute;left:0}
+.menu{background:var(--cream)}
+.menu-categories{display:flex;justify-content:center;gap:1rem;margin-bottom:2.5rem;flex-wrap:wrap}
+.menu-cat-btn{padding:0.5rem 1.5rem;border:1px solid var(--green);background:transparent;color:var(--green);border-radius:4px;cursor:pointer;font-size:0.85rem;font-weight:600;transition:all 0.3s;font-family:inherit;letter-spacing:1px;text-transform:uppercase}
+.menu-cat-btn.active,.menu-cat-btn:hover{background:var(--green);color:var(--cream)}
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem}
+.menu-card{background:var(--white);border-radius:8px;padding:1.75rem;border:1px solid var(--cream-dark);transition:all 0.3s}
+.menu-card:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(26,74,58,0.08)}
+.menu-card-header{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:0.75rem}
+.menu-card h3{font-size:1.1rem;color:var(--green-dark);flex:1}
+.menu-card .price{color:var(--gold);font-weight:700;font-size:1.1rem;white-space:nowrap;margin-left:1rem}
+.menu-card p{color:var(--text-muted);font-size:0.9rem}
+.menu-card .badge{display:inline-block;background:rgba(201,168,76,0.1);color:var(--gold);padding:0.2rem 0.6rem;border-radius:3px;font-size:0.75rem;font-weight:600;margin-top:0.5rem}
+.demo-notice{text-align:center;color:var(--text-light);font-size:0.85rem;margin-top:2rem;font-style:italic;padding:1rem;background:var(--cream-dark);border-radius:8px}
+.gallery{background:var(--white)}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem}
+.gallery-item{height:250px;background:linear-gradient(135deg,var(--cream-dark),var(--green-light));border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:2.5rem;color:var(--gold);transition:transform 0.3s;overflow:hidden}
+.gallery-item:hover{transform:scale(1.02)}
+.reservation{background:var(--green-dark)}
+.reservation .section-header h2{color:var(--cream)}
+.reservation .section-header p{color:rgba(250,246,240,0.7)}
+.reservation-form{max-width:600px;margin:0 auto;background:var(--green);border-radius:12px;padding:2.5rem;border:1px solid rgba(201,168,76,0.2)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.form-group{margin-bottom:1.25rem}
+.form-group label{display:block;color:var(--cream);font-size:0.85rem;font-weight:600;margin-bottom:0.5rem;letter-spacing:0.5px}
+.form-group input,.form-group textarea,.form-group select{width:100%;padding:0.75rem 1rem;background:rgba(250,246,240,0.08);border:1px solid rgba(201,168,76,0.3);border-radius:6px;color:var(--cream);font-size:0.95rem;transition:border-color 0.3s;font-family:inherit}
+.form-group input:focus,.form-group textarea:focus,.form-group select:focus{outline:none;border-color:var(--gold)}
+.form-group input::placeholder,.form-group textarea::placeholder{color:rgba(250,246,240,0.4)}
+.form-group textarea{resize:vertical;min-height:100px}
+.form-success{display:none;background:rgba(201,168,76,0.15);border:1px solid rgba(201,168,76,0.4);color:var(--gold);padding:1rem;border-radius:6px;text-align:center;margin-top:1rem;font-weight:600}
+.form-success.show{display:block}
+.contact{background:var(--cream)}
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:2rem}
+.contact-card{text-align:center;padding:2rem;background:var(--white);border-radius:8px;border:1px solid var(--cream-dark)}
+.contact-card .icon{font-size:2rem;margin-bottom:1rem;color:var(--gold)}
+.contact-card h3{color:var(--green-dark);font-size:1.1rem;margin-bottom:0.5rem}
+.contact-card p{color:var(--text-muted);font-size:0.9rem}
+footer{background:var(--green-dark);padding:3rem 2rem 1.5rem;border-top:1px solid rgba(201,168,76,0.15)}
+.footer-content{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:3rem;margin-bottom:2rem}
+.footer-brand .logo{margin-bottom:1rem;display:inline-block;font-size:1.3rem}
+.footer-brand p{color:rgba(250,246,240,0.6);font-size:0.9rem}
+.footer-col h4{color:var(--gold);font-size:0.9rem;margin-bottom:1rem;letter-spacing:2px;text-transform:uppercase}
+.footer-col ul{list-style:none}
+.footer-col ul li{margin-bottom:0.5rem}
+.footer-col ul a{color:rgba(250,246,240,0.6);text-decoration:none;font-size:0.9rem;transition:color 0.3s}
+.footer-col ul a:hover{color:var(--gold)}
+.footer-bottom{max-width:1100px;margin:0 auto;padding-top:1.5rem;border-top:1px solid rgba(250,246,240,0.1);text-align:center;color:rgba(250,246,240,0.5);font-size:0.85rem}
+@media(max-width:768px){
+.hamburger{display:flex}
+.nav-links{display:none;position:absolute;top:70px;left:0;right:0;background:var(--green-dark);flex-direction:column;padding:1.5rem;gap:1rem;border-top:1px solid rgba(201,168,76,0.15)}
+.nav-links.open{display:flex}
+.hero h1{font-size:2.2rem}
+.hero p{font-size:1rem}
+.about-content{grid-template-columns:1fr;gap:2rem}
+.about-features{grid-template-columns:1fr}
+.contact-grid{grid-template-columns:1fr}
+.form-row{grid-template-columns:1fr}
+.footer-content{grid-template-columns:1fr;gap:2rem}
+.menu-grid{grid-template-columns:1fr}
+.gallery-grid{grid-template-columns:1fr 1fr}
+section{padding:3rem 1.5rem}
+.section-header h2{font-size:1.8rem}
+}
+@media(max-width:480px){
+.hero h1{font-size:1.8rem}
+.hero-buttons{flex-direction:column;align-items:center}
+.gallery-grid{grid-template-columns:1fr}
+}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;nav&gt;
+&lt;div class="nav-container"&gt;
+&lt;a href="#hero" class="logo" aria-label="SAFFRON bosh sahifa"&gt;Saffron&lt;/a&gt;
+&lt;ul class="nav-links" id="navLinks" role="navigation" aria-label="Asosiy navigatsiya"&gt;
+&lt;li&gt;&lt;a href="#about"&gt;Biz haqimizda&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#menu"&gt;Menyu&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#gallery"&gt;Galereya&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#reservation"&gt;Bron&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#contact"&gt;Aloqa&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;button class="hamburger" id="hamburger" aria-label="Menyuni ochish" aria-expanded="false"&gt;&lt;span&gt;&lt;/span&gt;&lt;span&gt;&lt;/span&gt;&lt;span&gt;&lt;/span&gt;&lt;/button&gt;
+&lt;/div&gt;
+&lt;/nav&gt;
+&lt;section class="hero" id="hero"&gt;
+&lt;div class="hero-content"&gt;
+&lt;p class="hero-subtitle"&gt;Premium Restoran&lt;/p&gt;
+&lt;h1&gt;Milliy taomlar zamonaviy uslubbda&lt;/h1&gt;
+&lt;p&gt;SAFFRON — an'anaviy o'zbek oshxonasini zamonaviy taqdimot bilan uyg'unlashtirgan premium restoran. Har bir taom — san'at asari.&lt;/p&gt;
+&lt;div class="hero-buttons"&gt;
+&lt;a href="#reservation" class="btn btn-gold"&gt;Stol bron qilish&lt;/a&gt;
+&lt;a href="#menu" class="btn btn-outline-light"&gt;Menyuni korish&lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;section class="about" id="about"&gt;
+&lt;div class="container"&gt;
+&lt;div class="section-header"&gt;
+&lt;span class="subtitle"&gt;Biz haqimizda&lt;/span&gt;
+&lt;h2&gt;SAFFRON haqida&lt;/h2&gt;
+&lt;/div&gt;
+&lt;div class="about-content"&gt;
+&lt;div class="about-img" role="img" aria-label="Restoran muhiti rasmi"&gt;&amp;#127869;&lt;/div&gt;
+&lt;div class="about-text"&gt;
+&lt;h3&gt;An'ana va zamonaviylik uyg'unligi&lt;/h3&gt;
+&lt;p&gt;SAFFRONrestani O'zbekistonning boy oshxona an'analarini zamonaviy kulinariya texnikalari bilan birlashtirgan holda faoliyat yuritadi. Bizning oshpazlarimiz har bir taomga maxsus yondashuv bilan yondashadi.&lt;/p&gt;
+&lt;p&gt;Bizning maqsadimiz — mehmonlarimizga unutilmas ta'm va iliq muhit yaratish. Tabiiy mahsulotlar va har bir retsept puxta o'rganilgan.&lt;/p&gt;
+&lt;ul class="about-features"&gt;
+&lt;li&gt;Tabiiy mahsulotlar&lt;/li&gt;
+&lt;li&gt;Professional oshpazlar&lt;/li&gt;
+&lt;li&gt;Ilq muhit&lt;/li&gt;
+&lt;li&gt;Har kuni yangi menyu&lt;/li&gt;
+&lt;li&gt;Maxsus tadbirlar&lt;/li&gt;
+&lt;li&gt;Yetkazib berish xizmati&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;section class="menu" id="menu"&gt;
+&lt;div class="container"&gt;
+&lt;div class="section-header"&gt;
+&lt;span class="subtitle"&gt;Menyu&lt;/span&gt;
+&lt;h2&gt;Bizning taomlarimiz&lt;/h2&gt;
+&lt;p&gt;Har bir taom — maximum e'tibor va sevgi bilan tayyorlangan&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="menu-grid"&gt;
+&lt;article class="menu-card"&gt;
+&lt;div class="menu-card-header"&gt;
+&lt;h3&gt;Palov (Osh)&lt;/h3&gt;
+&lt;span class="price"&gt;45,000 so'm&lt;/span&gt;
+&lt;/div&gt;
+&lt;p&gt;An'anaviy o'zbek palovi — guruch, go'sht, sabzavot va ziravorlar bilan. Maxsus retsept bo'yicha tayyorlanadi.&lt;/p&gt;
+&lt;span class="badge"&gt;Omadagi taom&lt;/span&gt;
+&lt;/article&gt;
+&lt;article class="menu-card"&gt;
+&lt;div class="menu-card-header"&gt;
+&lt;h3&gt;Shashlik ( Mol go'shti)&lt;/h3&gt;
+&lt;span class="price"&gt;55,000 so'm&lt;/span&gt;
+&lt;/div&gt;
+&lt;p&gt;Mol go'shtidan tayyorlangan shashlik. Maxsus marinatda 24 soat damlangan. Non va sabzavotlar bilan.&lt;/p&gt;
+&lt;/article&gt;
+&lt;article class="menu-card"&gt;
+&lt;div class="menu-card-header"&gt;
+&lt;h3&gt;Somsa (Tovuqli)&lt;/h3&gt;
+&lt;span class="price"&gt;18,000 so'm&lt;/span&gt;
+&lt;/div&gt;
+&lt;p&gt;Tovuq go'shti va piyoz bilan to'ldirilgan somsa. Tandonda pishirilgan. Yashil salat bilan.&lt;/p&gt;
+&lt;/article&gt;
+&lt;article class="menu-card"&gt;
+&lt;div class="menu-card-header"&gt;
+&lt;h3&gt;Manti&lt;/h3&gt;
+&lt;span class="price"&gt;35,000 so'm&lt;/span&gt;
+&lt;/div&gt;
+&lt;p&gt;Bug'da pishirilgan manti. Qaymoq va yogurt sous bilan. An'anaviy retsept.&lt;/p&gt;
+&lt;/article&gt;
+&lt;article class="menu-card"&gt;
+&lt;div class="menu-card-header"&gt;
+&lt;h3&gt;Sho'rva (Toyuq)&lt;/h3&gt;
+&lt;span class="price"&gt;28,000 so'm&lt;/span&gt;
+&lt;/div&gt;
+&lt;p&gt;Toyuq go'shtidan tayyorlangan an'anaviy sho'rva. Sabzavotlar va non bilan.&lt;/p&gt;
+&lt;/article&gt;
+&lt;article class="menu-card"&gt;
+&lt;div class="menu-card-header"&gt;
+&lt;h3&gt;Lag'mon (Qovurilgan)&lt;/h3&gt;
+&lt;span class="price"&gt;38,000 so'm&lt;/span&gt;
+&lt;/div&gt;
+&lt;p&gt;Qo'lda tortilgan lag'mon. Sabzavotlar va go'sht bilan. Yangi retsept bo'yicha.&lt;/p&gt;
+&lt;/article&gt;
+&lt;article class="menu-card"&gt;
+&lt;div class="menu-card-header"&gt;
+&lt;h3&gt;Kabob (Burger)&lt;/h3&gt;
+&lt;span class="price"&gt;25,000 so'm&lt;/span&gt;
+&lt;/div&gt;
+&lt;p&gt;Zamonaviy uslubdagi kabob. Maxsus sous va sabzavotlar bilan. Non bilan.&lt;/p&gt;
+&lt;/article&gt;
+&lt;article class="menu-card"&gt;
+&lt;div class="menu-card-header"&gt;
+&lt;h3&gt;Non (Tandon)&lt;/h3&gt;
+&lt;span class="price"&gt;8,000 so'm&lt;/span&gt;
+&lt;/div&gt;
+&lt;p&gt;Tandonda pishirilgan an'anaviy o'zbek noni. Issiq holda dasturxon zinatadi.&lt;/p&gt;
+&lt;/article&gt;
+&lt;article class="menu-card"&gt;
+&lt;div class="menu-card-header"&gt;
+&lt;h3&gt;Sumalak&lt;/h3&gt;
+&lt;span class="price"&gt;22,000 so'm&lt;/span&gt;
+&lt;/div&gt;
+&lt;p&gt;Bahor bayrami an'anaviy shirinligi. Sepal non bilan birga. Meva va yong'oq bilan.&lt;/p&gt;
+&lt;/article&gt;
+&lt;/div&gt;
+&lt;div class="demo-notice"&gt;
+&lt;p&gt;&amp;#9888;&amp;#65039; Barcha narxlar va taomlar namoyish (demo) uchun keltirilgan. Haqiqiy menyu va narxlar farqli bo'lishi mumkin.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;section class="gallery" id="gallery"&gt;
+&lt;div class="container"&gt;
+&lt;div class="section-header"&gt;
+&lt;span class="subtitle"&gt;Galereya&lt;/span&gt;
+&lt;h2&gt;Restoran muhiti&lt;/h2&gt;
+&lt;p&gt;Bizning iliq muhitimiz va taomlarimiz&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="gallery-grid"&gt;
+&lt;div class="gallery-item" role="img" aria-label="Restoran zal"&gt;&amp;#127869;&lt;/div&gt;
+&lt;div class="gallery-item" role="img" aria-label="Taomlar"&gt;&amp;#127858;&lt;/div&gt;
+&lt;div class="gallery-item" role="img" aria-label="Oshxona"&gt;&amp;#128104;&amp;#8205;&amp;#127859;&lt;/div&gt;
+&lt;div class="gallery-item" role="img" aria-label="Tadbirlar"&gt;&amp;#127881;&lt;/div&gt;
+&lt;div class="gallery-item" role="img" aria-label="Non"&gt;&amp;#129388;&lt;/div&gt;
+&lt;div class="gallery-item" role="img" aria-label="Shirinliklar"&gt;&amp;#127856;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;section class="reservation" id="reservation"&gt;
+&lt;div class="container"&gt;
+&lt;div class="section-header"&gt;
+&lt;span class="subtitle" style="color:var(--gold)"&gt;Bron qilish&lt;/span&gt;
+&lt;h2&gt;Stol bron qilish&lt;/h2&gt;
+&lt;p&gt;Qulay vaqtda stol bron qiling va bizni ziyorat qiling&lt;/p&gt;
+&lt;/div&gt;
+&lt;form class="reservation-form" id="reservationForm" aria-label="Stol bron qilish formasi" novalidate&gt;
+&lt;div class="form-row"&gt;
+&lt;div class="form-group"&gt;
+&lt;label for="res-name"&gt;Ismingiz *&lt;/label&gt;
+&lt;input type="text" id="res-name" name="name" required placeholder="Ismingizni kiriting"&gt;
+&lt;/div&gt;
+&lt;div class="form-group"&gt;
+&lt;label for="res-phone"&gt;Telefon *&lt;/label&gt;
+&lt;input type="tel" id="res-phone" name="phone" required placeholder="+998 90 000 00 00"&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="form-row"&gt;
+&lt;div class="form-group"&gt;
+&lt;label for="res-date"&gt;Sana *&lt;/label&gt;
+&lt;input type="date" id="res-date" name="date" required&gt;
+&lt;/div&gt;
+&lt;div class="form-group"&gt;
+&lt;label for="res-time"&gt;Vaqt *&lt;/label&gt;
+&lt;input type="time" id="res-time" name="time" required&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="form-row"&gt;
+&lt;div class="form-group"&gt;
+&lt;label for="res-guests"&gt;Mehmonlar soni *&lt;/label&gt;
+&lt;select id="res-guests" name="guests" required&gt;
+&lt;option value=""&gt;Tanlang&lt;/option&gt;
+&lt;option value="1-2"&gt;1-2 kishi&lt;/option&gt;
+&lt;option value="3-4"&gt;3-4 kishi&lt;/option&gt;
+&lt;option value="5-6"&gt;5-6 kishi&lt;/option&gt;
+&lt;option value="7-10"&gt;7-10 kishi&lt;/option&gt;
+&lt;option value="10+"&gt;10+ kishi&lt;/option&gt;
+&lt;/select&gt;
+&lt;/div&gt;
+&lt;div class="form-group"&gt;
+&lt;label for="res-occasion"&gt;Tadbir&lt;/label&gt;
+&lt;select id="res-occasion" name="occasion"&gt;
+&lt;option value=""&gt;Tanlang (ixtiyoriy)&lt;/option&gt;
+&lt;option value="tug'ilgan-kun"&gt;Tug'ilgan kun&lt;/option&gt;
+&lt;option value="yubilei"&gt;Yubilei&lt;/option&gt;
+&lt;option value="to'y"&gt;To'y&lt;/option&gt;
+&lt;option value="ish-tadbiri"&gt;Ish tadbiri&lt;/option&gt;
+&lt;option value="boshqa"&gt;Boshqa&lt;/option&gt;
+&lt;/select&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="form-group"&gt;
+&lt;label for="res-notes"&gt;Qo'shimcha izohlar&lt;/label&gt;
+&lt;textarea id="res-notes" name="notes" placeholder="Maxsus istaklar yoki izohlar..."&gt;&lt;/textarea&gt;
+&lt;/div&gt;
+&lt;button type="submit" class="btn btn-gold" style="width:100%"&gt;Bron qilish&lt;/button&gt;
+&lt;div class="form-success" id="resSuccess" role="alert"&gt;
+&amp;#10003; Rahmat! Bron so'rovingiz muvaffaqiyatli yuborildi. Tez orada siz bilan bog'lanamiz.
+&lt;/div&gt;
+&lt;/form&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;section class="contact" id="contact"&gt;
+&lt;div class="container"&gt;
+&lt;div class="section-header"&gt;
+&lt;span class="subtitle"&gt;Aloqa&lt;/span&gt;
+&lt;h2&gt;Biz bilan bog'laning&lt;/h2&gt;
+&lt;/div&gt;
+&lt;div class="contact-grid"&gt;
+&lt;div class="contact-card"&gt;
+&lt;div class="icon" aria-hidden="true"&gt;&amp;#128205;&lt;/div&gt;
+&lt;h3&gt;Manzil&lt;/h3&gt;
+&lt;p&gt;Toshkent sh., Amir Temur ko'chasi (namunaviy)&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="contact-card"&gt;
+&lt;div class="icon" aria-hidden="true"&gt;&amp;#128222;&lt;/div&gt;
+&lt;h3&gt;Telefon&lt;/h3&gt;
+&lt;p&gt;+998 71 234 56 78 (namunaviy)&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="contact-card"&gt;
+&lt;div class="icon" aria-hidden="true"&gt;&amp;#128337;&lt;/div&gt;
+&lt;h3&gt;Ish vaqti&lt;/h3&gt;
+&lt;p&gt;Har kuni: 10:00 - 23:00&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;footer&gt;
+&lt;div class="footer-content"&gt;
+&lt;div class="footer-brand"&gt;
+&lt;a href="#hero" class="logo"&gt;Saffron&lt;/a&gt;
+&lt;p&gt;Milliy va zamonaviy oshxona. Har bir taom — san'at asari.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="footer-col"&gt;
+&lt;h4&gt;Navigatsiya&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#about"&gt;Biz haqimizda&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#menu"&gt;Menyu&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#gallery"&gt;Galereya&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#reservation"&gt;Bron&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#contact"&gt;Aloqa&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;div class="footer-col"&gt;
+&lt;h4&gt;Aloqa&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="tel:+998712345678"&gt;+998 71 234 56 78&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="mailto:info@saffron-example.uz"&gt;info@saffron-example.uz&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#contact"&gt;Toshkent, O'zbekiston&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="footer-bottom"&gt;
+&lt;p&gt;&amp;copy; 2024 SAFFRON. Barcha huquqlar himoyalangan. | Portfolio demo loyiha.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/footer&gt;
+&lt;script&gt;
+var hamburger=document.getElementById('hamburger');
+var navLinks=document.getElementById('navLinks');
+hamburger.addEventListener('click',function(){
+navLinks.classList.toggle('open');
+hamburger.setAttribute('aria-expanded',navLinks.classList.contains('open'));
+});
+navLinks.querySelectorAll('a').forEach(function(a){
+a.addEventListener('click',function(){
+navLinks.classList.remove('open');
+hamburger.setAttribute('aria-expanded','false');
+});
+});
+document.getElementById('reservationForm').addEventListener('submit',function(e){
+e.preventDefault();
+var success=document.getElementById('resSuccess');
+success.classList.add('show');
+this.reset();
+setTimeout(function(){success.classList.remove('show');},5000);
+});
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
